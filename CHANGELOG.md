@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.1.19 (2026-12-05) Selects Use model names by default in the FOMOD installer.
 - 0.1.18 (2026-12-05) Moves Fix Advantech Zoom and PDA My Tasks Compatibility to a second installer page.
 - 0.1.17 (2026-12-05) Updates the English and Russian FOMOD description for PDA My Tasks compatibility.
 - 0.1.16 (2026-12-05) Adds Back to Launcher to the PDA My Tasks2 RF receiver app and limits opening the app to the HP iPAQ h1945 Pocket PC.

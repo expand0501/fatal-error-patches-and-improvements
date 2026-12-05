@@ -1,4 +1,4 @@
-Fatal Error PDA Icon Fix 0.1.18 by Expand
+Fatal Error PDA Icon Fix 0.1.19 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
 The installer offers rendered Fatal Error artwork with or without tier badges.
@@ -12,8 +12,8 @@ Disable older Fatal Error PDA icon patches and the standalone Fatal Error
 PDA Names patch, then restart the game.
 Existing saves are supported.
 
-Check Use model names to rename Version 0.1, v2.0 and v3.1 to HP iPAQ h1930,
-Dell Axim X51v and Juniper Archer Field PC.
+Use model names is selected by default. It renames Version 0.1, v2.0 and
+v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC.
 
 Check Fix Advantech zoom if the Advantech P37B screen is cut off when
 zooming in with Fatal Error's New PDA 3D Models in GAMMA.
@@ -37,8 +37,8 @@ The blue, green, and red chevrons are from Kos' GRIP.
 Fatal Error PDA Names, затем перезапустите игру.
 Можно использовать с текущим сохранением.
 
-Включите Use model names, чтобы заменить названия версий 0.1, 2.0 и 3.1
-на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.
+Опция Use model names включена по умолчанию. Она заменяет названия версий
+0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.
 
 Включите Fix Advantech zoom, если при приближении экран Advantech P37B
 обрезается с вариантом New PDA 3D Models в Fatal Error с GAMMA.

@@ -10,8 +10,8 @@ If Fatal Error uses **Vanilla**, reinstall it with **1×1** or **2×1** first.
 Place the patch below Fatal Error and Kos' GRIP in the left pane. Disable
 any older Fatal Error PDA icon patches and restart the game.
 
-Check **Use model names** to rename Version 0.1, v2.0 and v3.1 to HP iPAQ
-h1930, Dell Axim X51v and Juniper Archer Field PC. Disable the standalone
+**Use model names** is selected by default. It renames Version 0.1, v2.0
+and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC. Disable the standalone
 Fatal Error PDA Names patch so the installer's checkbox controls the names.
 
 Check **Fix Advantech zoom** if the Advantech P37B screen is cut off when
@@ -33,8 +33,8 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 в левой панели.
 Отключите предыдущие патчи иконок ПДА Fatal Error и перезапустите игру.
 
-Включите **Use model names**, чтобы заменить названия версий 0.1, 2.0 и 3.1
-на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC. Отключите
+Опция **Use model names** включена по умолчанию. Она заменяет названия
+версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC. Отключите
 отдельный патч Fatal Error PDA Names, чтобы выбор зависел от этой галочки.
 
 Включите **Fix Advantech zoom**, если при приближении экран Advantech P37B

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.18</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.19</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -57,7 +57,7 @@
 Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
               <image path="fomod\images\model-names.png" />
               <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
-              <typeDescriptor><type name="Optional" /></typeDescriptor>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
           </plugins>
         </group>
