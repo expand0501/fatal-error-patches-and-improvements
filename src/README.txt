@@ -1,4 +1,4 @@
-Fatal Error PDA Icon Fix 0.1.6 by Expand
+Fatal Error PDA Icon Fix 0.1.7 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
 The installer offers rendered Fatal Error artwork with or without tier badges.
@@ -7,8 +7,12 @@ The MilDEF render uses its original game body and label textures.
 Install this ZIP in MO2 and choose whether to show tier badges and whether
 to use 1x1 or 2x1 icons. Choose the size you selected in Fatal Error.
 Place this patch below Fatal Error and Kos' GRIP in MO2's left pane.
-Disable older Fatal Error PDA icon patches, then restart the game.
+Disable older Fatal Error PDA icon patches and the standalone Fatal Error
+PDA Names patch, then restart the game.
 Existing saves are supported.
+
+Check Use model names to rename Version 0.1, v2.0 and v3.1 to HP iPAQ h1930,
+Dell Axim X51v and Juniper Archer Field PC.
 
 The blue, green, and red chevrons are from Kos' GRIP.
 
@@ -19,5 +23,9 @@ The blue, green, and red chevrons are from Kos' GRIP.
 Установите ZIP через MO2 и выберите, отображать ли значки тиров, а также
 размер иконок 1x1 или 2x1. Выберите размер, который используется в Fatal Error.
 Разместите патч ниже Fatal Error и Kos' GRIP в левой панели MO2.
-Отключите предыдущие патчи иконок ПДА Fatal Error и перезапустите игру.
+Отключите предыдущие патчи иконок ПДА Fatal Error и отдельный патч
+Fatal Error PDA Names, затем перезапустите игру.
 Можно использовать с текущим сохранением.
+
+Включите Use model names, чтобы заменить названия версий 0.1, 2.0 и 3.1
+на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.

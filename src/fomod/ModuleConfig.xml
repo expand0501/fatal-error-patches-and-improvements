@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.6</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.7</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
   <installSteps order="Explicit">
-    <installStep name="PDA icons">
+    <installStep name="PDA options">
       <optionalFileGroups order="Explicit">
         <group name="Tier badges" type="SelectExactlyOne">
           <plugins order="Explicit">
@@ -39,6 +39,17 @@
 
 Горизонтальные иконки на две ячейки инвентаря.</description>
               <conditionFlags><flag name="PdaIconSize">2x1</flag></conditionFlags>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="PDA names" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Use model names">
+              <description>Renames Version 0.1, v2.0 and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC.
+
+Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
+              <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
           </plugins>

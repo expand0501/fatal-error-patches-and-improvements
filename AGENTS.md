@@ -1,5 +1,11 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.7 optional model names
+
+Use model names is an unchecked FOMOD option for any icon combination.
+Its DLTX and string tables match Fatal Error PDA Names 0.1.0. Test the
+checkbox with the standalone naming patch disabled.
+
 ## 0.1.6 FOMOD
 
 One MO2 installer offers two independent choices for tier badges and grid

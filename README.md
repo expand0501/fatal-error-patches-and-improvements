@@ -9,6 +9,10 @@ or 2×1** in the installer. Use the size you selected in Fatal Error.
 Place the patch below Fatal Error and Kos' GRIP in the left pane. Disable
 any older Fatal Error PDA icon patches and restart the game.
 
+Check **Use model names** to rename Version 0.1, v2.0 and v3.1 to HP iPAQ
+h1930, Dell Axim X51v and Juniper Archer Field PC. Disable the standalone
+Fatal Error PDA Names patch so the installer's checkbox controls the names.
+
 Отдельный патч для Fatal Error 1.7.9.6 и HD Inventory Icons Framework.
 Использует рендеры ПДА Fatal Error. Для MilDEF используются оригинальные
 игровые текстуры.
@@ -17,6 +21,10 @@ any older Fatal Error PDA icon patches and restart the game.
 без них** и **1×1 или 2×1**. Выберите размер, который используется в Fatal
 Error. Разместите патч ниже Fatal Error и Kos' GRIP в левой панели.
 Отключите предыдущие патчи иконок ПДА Fatal Error и перезапустите игру.
+
+Включите **Use model names**, чтобы заменить названия версий 0.1, 2.0 и 3.1
+на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC. Отключите
+отдельный патч Fatal Error PDA Names, чтобы выбор зависел от этой галочки.
 
 Blue, green, and red chevrons are from Kos' GRIP. The other badges were drawn
 for this patch.

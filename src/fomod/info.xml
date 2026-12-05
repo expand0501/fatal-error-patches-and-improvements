@@ -2,8 +2,8 @@
 <fomod>
   <Name>Fatal Error PDA Icon Fix</Name>
   <Author>Expand</Author>
-  <Version>0.1.6</Version>
-  <Description>Choose the size of the Fatal Error PDA icons and whether to show tier badges.
+  <Version>0.1.7</Version>
+  <Description>Choose the icon size, tier badges, and whether to use model names for three Fatal Error PDAs.
 
-Выберите размер иконок ПДА Fatal Error и отображение значков тиров.</Description>
+Выберите размер иконок, отображение значков тиров и замену названий трёх моделей ПДА Fatal Error.</Description>
 </fomod>
