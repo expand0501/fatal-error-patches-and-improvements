@@ -1,5 +1,11 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.13 shared layout configs
+
+FOMOD size choices install shared DLTX files and explain the matching
+Fatal Error atlas requirement. Badge choices only affect the selected DDS.
+Validate that all eight option combinations install the same files as 0.1.12.
+
 ## 0.1.12 playable PDA icons only
 
 Only the eight playable `device_pda_*` models use redesigned art. Looted

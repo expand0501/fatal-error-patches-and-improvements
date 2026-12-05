@@ -1,11 +1,12 @@
-Fatal Error PDA Icon Fix 0.1.12 by Expand
+Fatal Error PDA Icon Fix 0.1.13 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
 The installer offers rendered Fatal Error artwork with or without tier badges.
 The MilDEF render uses its original game body and label textures.
 
 Install this ZIP in MO2 and choose whether to show tier badges and whether
-to use 1x1 or 2x1 icons. Choose the size you selected in Fatal Error.
+to use 1x1 or 2x1 icons. Match the FE - PDA Icons size in Fatal Error.
+If Fatal Error uses Vanilla icons, reinstall it with 1x1 or 2x1 first.
 Place this patch below Fatal Error and Kos' GRIP in MO2's left pane.
 Disable older Fatal Error PDA icon patches and the standalone Fatal Error
 PDA Names patch, then restart the game.
@@ -21,7 +22,8 @@ The blue, green, and red chevrons are from Kos' GRIP.
 Для рендера MilDEF используются оригинальные игровые текстуры.
 
 Установите ZIP через MO2 и выберите, отображать ли значки тиров, а также
-размер иконок 1x1 или 2x1. Выберите размер, который используется в Fatal Error.
+размер иконок 1x1 или 2x1. Выберите размер из раздела FE - PDA Icons в Fatal Error.
+Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1 или 2x1.
 Разместите патч ниже Fatal Error и Kos' GRIP в левой панели MO2.
 Отключите предыдущие патчи иконок ПДА Fatal Error и отдельный патч
 Fatal Error PDA Names, затем перезапустите игру.

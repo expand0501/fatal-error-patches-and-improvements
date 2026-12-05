@@ -5,7 +5,8 @@ Framework. Uses rendered Fatal Error sprites, including the MilDEF with
 its original body and label textures.
 
 Install the ZIP in MO2 and pick **with or without tier badges** and **1×1
-or 2×1** in the installer. Use the size you selected in Fatal Error.
+or 2×1** in the installer. Match the **FE - PDA Icons** size in Fatal Error.
+If Fatal Error uses **Vanilla**, reinstall it with **1×1** or **2×1** first.
 Place the patch below Fatal Error and Kos' GRIP in the left pane. Disable
 any older Fatal Error PDA icon patches and restart the game.
 
@@ -19,7 +20,9 @@ Fatal Error PDA Names patch so the installer's checkbox controls the names.
 
 Установите ZIP через MO2. В установщике выберите **со значками тиров или
 без них** и **1×1 или 2×1**. Выберите размер, который используется в Fatal
-Error. Разместите патч ниже Fatal Error и Kos' GRIP в левой панели.
+Error. Если выбран вариант **Vanilla**, сначала переустановите Fatal Error
+с вариантом **1×1** или **2×1**. Разместите патч ниже Fatal Error и Kos' GRIP
+в левой панели.
 Отключите предыдущие патчи иконок ПДА Fatal Error и перезапустите игру.
 
 Включите **Use model names**, чтобы заменить названия версий 0.1, 2.0 и 3.1

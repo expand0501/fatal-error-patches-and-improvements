@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.12</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.13</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -27,21 +27,23 @@
             </plugin>
           </plugins>
         </group>
-        <group name="Icon size" type="SelectExactlyOne">
+        <group name="Icon size (match Fatal Error)" type="SelectExactlyOne">
           <plugins order="Explicit">
             <plugin name="1x1">
-              <description>Compact icons that occupy one inventory cell.
+              <description>Requires FE - PDA Icons set to 1x1 in Fatal Error. If you selected Vanilla, reinstall Fatal Error with 1x1 first.
 
-Компактные иконки на одну ячейку инвентаря.</description>
+В установщике Fatal Error выберите 1x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1.</description>
               <image path="fomod\images\size-1x1.png" />
+              <files><folder source="06 1x1 Config\gamedata" destination="gamedata" /></files>
               <conditionFlags><flag name="PdaIconSize">1x1</flag></conditionFlags>
               <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
             <plugin name="2x1">
-              <description>Horizontal icons that occupy two inventory cells.
+              <description>Requires FE - PDA Icons set to 2x1 in Fatal Error. If you selected Vanilla, reinstall Fatal Error with 2x1 first.
 
-Горизонтальные иконки на две ячейки инвентаря.</description>
+В установщике Fatal Error выберите 2x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 2x1.</description>
               <image path="fomod\images\size-2x1.png" />
+              <files><folder source="07 2x1 Config\gamedata" destination="gamedata" /></files>
               <conditionFlags><flag name="PdaIconSize">2x1</flag></conditionFlags>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
