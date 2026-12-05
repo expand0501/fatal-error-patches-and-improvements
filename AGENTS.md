@@ -1,5 +1,10 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.10 thinner star outlines
+
+Thin the black outline on the GETAC and Advantech stars in both layouts.
+Keep the Advantech chevron and the other tier badges as shipped in 0.1.9.
+
 ## 0.1.9 high-resolution installer previews
 
 All five previews are 1920 px wide. Use the original PDA renders and badge

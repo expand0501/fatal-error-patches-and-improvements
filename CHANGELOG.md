@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.1.10 (2026-12-05) Thins the black outline on the GETAC and Advantech stars in both icon sizes and the installer preview.
 - 0.1.9 (2026-12-05) Rebuilds all five MO2 installer previews at 1920 px wide using the original PDA renders.
 - 0.1.8 (2026-12-05) Adds five installer previews for tier badges, icon size and optional PDA model names.
 - 0.1.7 (2026-12-05) Adds an optional installer checkbox for the three real-world PDA model names.
