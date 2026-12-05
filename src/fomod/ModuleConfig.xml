@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.17</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.18</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -61,9 +61,13 @@
             </plugin>
           </plugins>
         </group>
-        <group name="3D PDA" type="SelectAny">
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="Optional fixes">
+      <optionalFileGroups order="Explicit">
+        <group name="Fix Advantech Zoom" type="SelectAny">
           <plugins order="Explicit">
-            <plugin name="Fix Advantech zoom">
+            <plugin name="Fix Advantech Zoom">
               <description>For Fatal Error's New PDA 3D Models in GAMMA. Restores the Advantech P37B's GAMMA zoom position. The image shows the clipping before the fix.
 
 Для варианта New PDA 3D Models в Fatal Error с GAMMA. Восстанавливает положение Advantech P37B при приближении. На изображении показано, как экран обрезается до исправления.</description>
@@ -73,9 +77,9 @@
             </plugin>
           </plugins>
         </group>
-        <group name="Compatibility" type="SelectAny">
+        <group name="PDA My Tasks Compatibility" type="SelectAny">
           <plugins order="Explicit">
-            <plugin name="PDA My Tasks compatibility">
+            <plugin name="PDA My Tasks Compatibility">
               <description>Enable if you use "PDA My Tasks" mod with Fatal Error 1.7.9.6. Restores Task List in Area Map. With newer version of "PDA My Tasks", the RF receiver app is available only on the HP iPAQ h1945 Pocket PC and has a Back to Launcher button.
 
 Включите эту опцию, если используете мод «PDA My Tasks» вместе с Fatal Error 1.7.9.6. Она возвращает кнопку «Список заданий» на экране карты. В более новой версии «PDA My Tasks» приложение радиоприёмника доступно только на HP iPAQ h1945 Pocket PC. В приложении есть кнопка «Назад в меню».</description>
