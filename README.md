@@ -19,6 +19,8 @@ zooming in with Fatal Error's **New PDA 3D Models** in GAMMA.
 
 Check **PDA My Tasks compatibility** if you use PDA My Tasks. It restores the
 Task List button in Area Map with Fatal Error 1.7.9.6.
+With PDA My Tasks2, the RF receiver app is exclusive to the HP iPAQ h1945
+Pocket PC and has a **Back to Launcher** button.
 
 Отдельный патч для Fatal Error 1.7.9.6 и HD Inventory Icons Framework.
 Использует рендеры ПДА Fatal Error. Для MilDEF используются оригинальные
@@ -40,6 +42,8 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 
 Включите **PDA My Tasks compatibility**, если используете PDA My Tasks.
 Опция возвращает кнопку списка заданий на карте с Fatal Error 1.7.9.6.
+С PDA My Tasks2 приложение радиоприёмника доступно только на HP iPAQ h1945
+Pocket PC. Кнопка **Назад в меню** возвращает в меню приложений.
 
 Blue, green, and red chevrons are from Kos' GRIP. The other badges were drawn
 for this patch.

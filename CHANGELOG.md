@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.1.16 (2026-12-05) Adds Back to Launcher to the PDA My Tasks2 RF receiver app and limits opening the app to the HP iPAQ h1945 Pocket PC.
 - 0.1.15 (2026-12-05) Adds optional PDA My Tasks compatibility to restore the Task List button in Fatal Error's Area Map.
 - 0.1.14 (2026-12-05) Adds an optional FOMOD fix for the Advantech P37B's 3D zoom position in GAMMA.
 - 0.1.13 (2026-12-05) Shows the matching Fatal Error layout requirement in the installer and shares each layout config across both badge choices.

@@ -1,5 +1,14 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.16 RF receiver app
+
+In `v34 - fatal error mod setup`, enable Fatal Error and PDA My Tasks2 and
+select the PDA My Tasks compatibility checkbox. Open Launcher on Fatal
+Error's HP iPAQ h1945 Pocket PC (`device_pda_1`), open the RF receiver,
+then press Back to Launcher. Equip another model and confirm the app is
+absent. Equip the h1945 again and confirm the app returns. Repeat after
+loading a save and check that the standalone RF receiver still tunes.
+
 ## 0.1.15 optional PDA My Tasks compatibility
 
 The unchecked FOMOD option supplies a patched copy of Ncenka's Fatal Error
