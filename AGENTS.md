@@ -1,5 +1,10 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.9 high-resolution installer previews
+
+All five previews are 1920 px wide. Use the original PDA renders and badge
+sources for the enlarged previews. The game still uses the packaged DDS files.
+
 ## 0.1.8 installer previews
 
 Each FOMOD option shows a PNG preview. Icon previews use crops from the DDS
