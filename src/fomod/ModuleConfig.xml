@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.16</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.17</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -76,9 +76,9 @@
         <group name="Compatibility" type="SelectAny">
           <plugins order="Explicit">
             <plugin name="PDA My Tasks compatibility">
-              <description>Enable if you use PDA My Tasks with Fatal Error 1.7.9.6. Restores Task List in Area Map. With PDA My Tasks2, the RF receiver app is available only on the HP iPAQ h1945 Pocket PC and has a Back to Launcher button.
+              <description>Enable if you use "PDA My Tasks" mod with Fatal Error 1.7.9.6. Restores Task List in Area Map. With newer version of "PDA My Tasks", the RF receiver app is available only on the HP iPAQ h1945 Pocket PC and has a Back to Launcher button.
 
-Включите, если используете PDA My Tasks вместе с Fatal Error 1.7.9.6. Возвращает кнопку списка заданий на карте. С PDA My Tasks2 приложение радиоприёмника доступно только на HP iPAQ h1945 Pocket PC и имеет кнопку возврата в меню.</description>
+Включите эту опцию, если используете мод «PDA My Tasks» вместе с Fatal Error 1.7.9.6. Она возвращает кнопку «Список заданий» на экране карты. В более новой версии «PDA My Tasks» приложение радиоприёмника доступно только на HP iPAQ h1945 Pocket PC. В приложении есть кнопка «Назад в меню».</description>
               <files><folder source="09 PDA My Tasks Compatibility\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
