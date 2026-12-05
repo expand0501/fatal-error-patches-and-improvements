@@ -22,8 +22,8 @@ zooming in with Fatal Error's **New PDA 3D Models** in GAMMA.
 Check **PDA My Tasks compatibility** if you use PDA My Tasks. It restores the
 Task List button in Area Map with Fatal Error 1.7.9.6.
 With PDA My Tasks2, the RF receiver app has a **Back to Launcher** button.
-The RF receiver app and Artefact Almanac require an HP iPAQ h1945 Pocket PC
-or a higher-tier PDA. **Grey Almanac Icon** on the second installer page
+Remote task turn-in, the RF receiver app, and Artefact Almanac require an HP
+iPAQ h1945 Pocket PC or higher-tier PDA. **Grey Almanac Icon** on the second installer page
 matches the Almanac tile to the Fatal Error launcher.
 
 Отдельный патч для Fatal Error 1.7.9.6 и HD Inventory Icons Framework.
@@ -47,8 +47,8 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 Включите **PDA My Tasks compatibility**, если используете PDA My Tasks.
 Опция возвращает кнопку списка заданий на карте с Fatal Error 1.7.9.6.
 С PDA My Tasks2 в приложении радиоприёмника есть кнопка **Назад в меню**.
-Для радиоприёмника в КПК и Artefact Almanac нужен HP iPAQ h1945 Pocket PC
-или КПК более высокого тира. Опция **Grey Almanac Icon** на второй странице
+Для дистанционной сдачи заданий, радиоприёмника в КПК и Artefact Almanac
+нужен HP iPAQ h1945 Pocket PC или КПК более высокого тира. Опция **Grey Almanac Icon** на второй странице
 установщика подбирает для иконки альманаха серый цвет меню Fatal Error.
 
 Blue, green, and red chevrons are from Kos' GRIP. The other badges were drawn

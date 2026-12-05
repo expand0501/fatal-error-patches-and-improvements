@@ -1,5 +1,13 @@
 # Fatal Error PDA Icon Fix
 
+## 1.0.1 remote task turn-in
+
+In `v34 - fatal error mod setup`, complete an eligible non-story task with
+PDA My Tasks2 enabled. Open Area Map and Task List with the h1930 or GETAC
+and check that Turn in is absent. Equip the h1945 or a higher-tier PDA and
+check that Turn in appears and awards the normal reward. Check a second
+task through the usual NPC dialog on a tier 1 PDA.
+
 ## 0.1.20 Almanac and RF app access
 
 Both apps require Fatal Error tier 2 or higher in slot 8. Check the h1930
