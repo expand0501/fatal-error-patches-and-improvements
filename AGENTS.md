@@ -1,13 +1,21 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.20 Almanac and RF app access
+
+Both apps require Fatal Error tier 2 or higher in slot 8. Check the h1930
+and GETAC (tier 1), the h1945 (tier 2), and a higher-tier model in
+`v34 - fatal error mod setup`. Test launcher visibility after swapping
+PDAs, Almanac's optional PDA tab and flat hotkey, and RF Back to Launcher.
+With the grey icon option enabled, compare Almanac against BIOS and Database
+at both launcher icon sizes.
+
 ## 0.1.16 RF receiver app
 
 In `v34 - fatal error mod setup`, enable Fatal Error and PDA My Tasks2 and
 select the PDA My Tasks compatibility checkbox. Open Launcher on Fatal
 Error's HP iPAQ h1945 Pocket PC (`device_pda_1`), open the RF receiver,
-then press Back to Launcher. Equip another model and confirm the app is
-absent. Equip the h1945 again and confirm the app returns. Repeat after
-loading a save and check that the standalone RF receiver still tunes.
+then press Back to Launcher. Repeat after loading a save and check that the
+standalone RF receiver still tunes.
 
 ## 0.1.15 optional PDA My Tasks compatibility
 

@@ -23,9 +23,6 @@ function create_overrides_fatal_error_v1()
 	
 	local fe_main = pda.set_active_subdialog
     pda.set_active_subdialog = function (section)
-		if section == "eptRfTuner" then
-			return fe_main(expand_fe_rf_tuner_compat.resolve_rf_tab())
-		end
 	
 		local pda = db.actor:item_in_slot(8)
 		if not pda then return fe_main(section) end

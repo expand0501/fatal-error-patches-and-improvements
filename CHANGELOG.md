@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.1.20 (2026-12-06) Adds an optional grey Almanac launcher icon and makes Almanac and the RF receiver app available from the HP iPAQ h1945 Pocket PC onward.
 - 0.1.19 (2026-12-05) Selects Use model names by default in the FOMOD installer.
 - 0.1.18 (2026-12-05) Moves Fix Advantech Zoom and PDA My Tasks Compatibility to a second installer page.
 - 0.1.17 (2026-12-05) Updates the English and Russian FOMOD description for PDA My Tasks compatibility.

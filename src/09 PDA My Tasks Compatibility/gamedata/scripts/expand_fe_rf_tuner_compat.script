@@ -5,32 +5,6 @@ local launcher_tab = "eptLauncher"
 local back_button_id = "expand_fe_rf_back"
 local rf_app
 
-local function has_supported_pda()
-	local actor = db.actor
-	local equipped_pda = actor and actor:item_in_slot(8)
-	return equipped_pda and equipped_pda:section() == "device_pda_1"
-end
-
-local function sync_app_registration(mac)
-	local allowed = has_supported_pda()
-	local registered = mac.PDA_APPS[rf_app_id]
-	if allowed and not registered then
-		mac.add_app(rf_app_id, rf_app)
-	elseif not allowed and registered then
-		mac.remove_app(rf_app_id)
-	end
-	return allowed
-end
-
--- Fatal Error calls this for a direct tab request, including a stale RF tab
--- reopened after the player switches PDAs.
-function resolve_rf_tab()
-	if rf_app and not sync_app_registration(mac_mcm) then
-		return launcher_tab
-	end
-	return rf_tab
-end
-
 local function back_to_launcher()
 	local menu = ActorMenu.get_pda_menu()
 	if menu and menu:IsShown() then
@@ -47,8 +21,7 @@ local function install()
 	if not app then
 		return
 	end
-	if app.tab ~= rf_tab or type(app.func) ~= "function" or type(mac.get_ui) ~= "function"
-		or type(mac.add_app) ~= "function" or type(mac.remove_app) ~= "function" then
+	if app.tab ~= rf_tab or type(app.func) ~= "function" then
 		printf("![FE PDA My Tasks] Unexpected MAC RF app API, compatibility hook skipped")
 		return
 	end
@@ -66,12 +39,6 @@ local function install()
 			wnd.expand_fe_rf_back = true
 		end
 		return wnd
-	end
-
-	local open_launcher = mac.get_ui
-	mac.get_ui = function(...)
-		sync_app_registration(mac)
-		return open_launcher(...)
 	end
 end
 

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.19</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.20</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
+    <folder source="00 PDA App Access\gamedata" destination="gamedata" />
   </requiredInstallFiles>
   <installSteps order="Explicit">
     <installStep name="PDA options">
@@ -80,10 +81,21 @@
         <group name="PDA My Tasks Compatibility" type="SelectAny">
           <plugins order="Explicit">
             <plugin name="PDA My Tasks Compatibility">
-              <description>Enable if you use "PDA My Tasks" mod with Fatal Error 1.7.9.6. Restores Task List in Area Map. With newer version of "PDA My Tasks", the RF receiver app is available only on the HP iPAQ h1945 Pocket PC and has a Back to Launcher button.
+              <description>Enable if you use "PDA My Tasks" with Fatal Error 1.7.9.6. Restores Task List in Area Map and adds Back to Launcher to the RF receiver app in newer versions of "PDA My Tasks". The app is available on the HP iPAQ h1945 Pocket PC and higher-tier PDAs.
 
-Включите эту опцию, если используете мод «PDA My Tasks» вместе с Fatal Error 1.7.9.6. Она возвращает кнопку «Список заданий» на экране карты. В более новой версии «PDA My Tasks» приложение радиоприёмника доступно только на HP iPAQ h1945 Pocket PC. В приложении есть кнопка «Назад в меню».</description>
+Включите эту опцию, если используете мод «PDA My Tasks» вместе с Fatal Error 1.7.9.6. Она возвращает кнопку «Список заданий» на экране карты и добавляет кнопку «Назад в меню» в приложение радиоприёмника в новых версиях «PDA My Tasks». Приложение доступно на HP iPAQ h1945 Pocket PC и на КПК более высоких тиров.</description>
               <files><folder source="09 PDA My Tasks Compatibility\gamedata" destination="gamedata" /></files>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Almanac Icon" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Grey Almanac Icon">
+              <description>Matches the Artefact Almanac icon to the grey Fatal Error launcher icons. Almanac and the RF receiver app are available on the HP iPAQ h1945 Pocket PC and higher-tier PDAs.
+
+Подбирает для иконки Artefact Almanac серый цвет иконок меню Fatal Error. Альманах и приложение радиоприёмника доступны на HP iPAQ h1945 Pocket PC и на КПК более высоких тиров.</description>
+              <files><folder source="10 Grey Almanac Icon\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
           </plugins>

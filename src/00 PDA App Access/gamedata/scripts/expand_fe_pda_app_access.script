@@ -1,0 +1,47 @@
+-- Fatal Error assigns tier 2 to the HP iPAQ h1945.
+local min_pda_tier = 2
+local almanac_patched = false
+
+function supported_pda()
+	local actor = db.actor
+	if not actor then
+		return false
+	end
+	local equipped = actor:item_in_slot(8)
+	if not equipped then
+		return false
+	end
+	local tier = ini_sys:r_float_ex(equipped:section(), "tier")
+	return tier ~= nil and tier >= min_pda_tier
+end
+
+local function patch_almanac()
+	if almanac_patched then
+		return
+	end
+	local tab = rawget(_G, "almanac_tab")
+	local ui = rawget(_G, "ui_almanac")
+	if not (tab and ui and type(tab.page_ui) == "function" and type(ui.open_flat) == "function") then
+		return
+	end
+
+	-- The direct PDA tab and the optional hotkey bypass MAC's launcher.
+	local open_page = tab.page_ui
+	tab.page_ui = function(...)
+		if supported_pda() then
+			return open_page(...)
+		end
+		return mac_mcm.get_ui()
+	end
+	local open_flat = ui.open_flat
+	ui.open_flat = function(...)
+		if supported_pda() then
+			return open_flat(...)
+		end
+	end
+	almanac_patched = true
+end
+
+function on_game_start()
+	RegisterScriptCallback("on_game_load", patch_almanac)
+end
