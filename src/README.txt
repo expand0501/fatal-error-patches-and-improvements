@@ -1,21 +1,23 @@
-Fatal Error PDA Icon Fix 0.1.5 by Expand
+Fatal Error PDA Icon Fix 0.1.6 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
-This variant uses rendered Fatal Error artwork without tier badges.
+The installer offers rendered Fatal Error artwork with or without tier badges.
 The MilDEF render uses its original game body and label textures.
 
-1x1: install the archive normally in MO2, with the root gamedata as the mod data.
-2x1: in MO2's Manual installer, right-click 2x1 and choose Set data directory.
-Use the layout that matches the Fatal Error icon option you installed.
-Enable one Fatal Error PDA icon variant at higher priority than Fatal Error
-and Kos' GRIP. Restart the game after switching. Existing saves are supported.
+Install this ZIP in MO2 and choose whether to show tier badges and whether
+to use 1x1 or 2x1 icons. Choose the size you selected in Fatal Error.
+Place this patch below Fatal Error and Kos' GRIP in MO2's left pane.
+Disable older Fatal Error PDA icon patches, then restart the game.
+Existing saves are supported.
+
+The blue, green, and red chevrons are from Kos' GRIP.
 
 Требуются Fatal Error 1.7.9.6 от Ncenka и HD Inventory Icons Framework.
-Этот вариант использует рендеры ПДА Fatal Error без значков тиров.
+В установщике можно выбрать рендеры ПДА Fatal Error со значками тиров или без них.
 Для рендера MilDEF используются оригинальные игровые текстуры.
 
-1x1: установите архив в MO2 как обычно, используя корневую папку gamedata.
-2x1: при ручной установке в MO2 выберите папку 2x1 как папку данных.
-Выберите размер, который установлен в Fatal Error. Включите один вариант
-патча с приоритетом выше Fatal Error и Kos' GRIP, затем перезапустите игру.
+Установите ZIP через MO2 и выберите, отображать ли значки тиров, а также
+размер иконок 1x1 или 2x1. Выберите размер, который используется в Fatal Error.
+Разместите патч ниже Fatal Error и Kos' GRIP в левой панели MO2.
+Отключите предыдущие патчи иконок ПДА Fatal Error и перезапустите игру.
 Можно использовать с текущим сохранением.

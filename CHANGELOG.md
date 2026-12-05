@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.1.6 (2026-12-05) Combines the plain and tier icon builds in one MO2 installer with independent badge and size choices.
 - 0.1.5 (2026-12-05) Renders the MilDEF HUD model with its original game body and label textures.
 - 0.1.4 (2026-12-05) Switches to the rendered PDA artwork, with Kos' GRIP's military PDA sprite for the MilDEF.
 - 0.1.3 (2026-12-05) Ships the approved 2× cleanup of the original PDA art without badges, with 1×1 and 2×1 layouts.

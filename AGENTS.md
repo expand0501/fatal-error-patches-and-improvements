@@ -1,5 +1,12 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.6 FOMOD
+
+One MO2 installer offers two independent choices for tier badges and grid
+size. The four numbered payloads match the plain 0.1.5 and tier 0.1.3 builds.
+Tier badges with 1x1 icons are the recommended selections. Validate all
+four installer paths against their original DDS and DLTX files.
+
 ## 0.1.5 textured MilDEF
 
 The MilDEF uses the Fatal Error HUD mesh and the `item_pda2_black.dds` and

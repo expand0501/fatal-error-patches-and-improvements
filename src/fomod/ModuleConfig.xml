@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Fatal Error PDA Icon Fix 0.1.6</moduleName>
+  <requiredInstallFiles>
+    <file source="README.txt" destination="README.txt" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="PDA icons">
+      <optionalFileGroups order="Explicit">
+        <group name="Tier badges" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="With tier badges">
+              <description>Shows a badge for each PDA model.
+
+Показывает значок тира для каждой модели ПДА.</description>
+              <conditionFlags><flag name="PdaTierBadges">with</flag></conditionFlags>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="Without tier badges">
+              <description>Shows only the PDA artwork.
+
+Показывает только изображение ПДА.</description>
+              <conditionFlags><flag name="PdaTierBadges">without</flag></conditionFlags>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Icon size" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="1x1">
+              <description>Compact icons that occupy one inventory cell.
+
+Компактные иконки на одну ячейку инвентаря.</description>
+              <conditionFlags><flag name="PdaIconSize">1x1</flag></conditionFlags>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="2x1">
+              <description>Horizontal icons that occupy two inventory cells.
+
+Горизонтальные иконки на две ячейки инвентаря.</description>
+              <conditionFlags><flag name="PdaIconSize">2x1</flag></conditionFlags>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+  <conditionalFileInstalls>
+    <patterns>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="without" />
+          <flagDependency flag="PdaIconSize" value="1x1" />
+        </dependencies>
+        <files><folder source="01 1x1 No Tier\gamedata" destination="gamedata" /></files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="without" />
+          <flagDependency flag="PdaIconSize" value="2x1" />
+        </dependencies>
+        <files><folder source="02 2x1 No Tier\gamedata" destination="gamedata" /></files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="with" />
+          <flagDependency flag="PdaIconSize" value="1x1" />
+        </dependencies>
+        <files><folder source="03 1x1 With Tier\gamedata" destination="gamedata" /></files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="with" />
+          <flagDependency flag="PdaIconSize" value="2x1" />
+        </dependencies>
+        <files><folder source="04 2x1 With Tier\gamedata" destination="gamedata" /></files>
+      </pattern>
+    </patterns>
+  </conditionalFileInstalls>
+</config>
