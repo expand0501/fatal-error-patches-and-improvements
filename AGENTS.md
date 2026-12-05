@@ -1,5 +1,17 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.12 playable PDA icons only
+
+Only the eight playable `device_pda_*` models use redesigned art. Looted
+and Senya's quest PDAs retain the original Fatal Error icon crops. GRIP's
+three direct looted PDA overrides still take priority. The uncommon loot
+fallback copies its original sprite at double pixel density to match GRIP's
+inherited scale. The damaged quest Kulon inherits its crop from the intact one.
+
+In-game check in `v34 - fatal error mod setup`: open Items (Device) in the
+debug spawner and compare the eight playable icons with the looted row.
+Check the quest variants by section and repeat with the 2x1 FE layout.
+
 ## 0.1.10 thinner star outlines
 
 Thin the black outline on the GETAC and Advantech stars in both layouts.
