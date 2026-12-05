@@ -1,4 +1,4 @@
-Fatal Error PDA Icon Fix 1.0.1 by Expand
+Fatal Error Patches and Improvements 1.0.2 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
 The installer offers rendered Fatal Error artwork with or without tier badges.

@@ -1,4 +1,4 @@
-# Fatal Error PDA Icon Fix
+# Fatal Error Patches and Improvements
 
 [Download the latest release / Скачать последнюю версию](https://github.com/expand0501/fatal-error-pda-icon-fix/releases/latest)
 

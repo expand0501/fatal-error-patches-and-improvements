@@ -1,5 +1,6 @@
 # Changelog
 
+- 1.0.2 (2026-12-06) Renames the mod to Fatal Error Patches and Improvements.
 - 1.0.1 (2026-12-06) Requires an HP iPAQ h1945 Pocket PC or higher-tier PDA to turn in tasks remotely through PDA My Tasks.
 - 1.0.0 (2026-12-06) First public release of the tested 0.1.20 build.
 - 0.1.20 (2026-12-06) Adds an optional grey Almanac launcher icon and makes Almanac and the RF receiver app available from the HP iPAQ h1945 Pocket PC onward.
