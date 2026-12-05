@@ -1,5 +1,29 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.5 textured MilDEF
+
+The MilDEF uses the Fatal Error HUD mesh and the `item_pda2_black.dds` and
+`item_pda2_label.dds` textures from `F:\Anomaly\db\textures\textures.db1`.
+Only the baked icon atlas ships with the patch. The remaining renders and
+the two layout configs follow 0.1.4.
+
+## 0.1.4 rendered artwork
+
+Matches the chosen preview based on the Fatal Error meshes. The MilDEF
+uses GRIP's military PDA crop, with the old red chevrons isolated and
+removed. The remaining setup follows 0.1.3.
+
+## 0.1.3 cleaned artwork
+
+Uses 100 pixels per logical cell with `inv_grid_scale = 2`. Requires Fatal
+Error and HD Inventory Icons Framework. Root gamedata is 1x1 and the 2x1
+folder is the alternate MO2 data directory. The tier variant shares the same
+layout configs and differs in badge pixels. Check the spawner, inventory,
+crafting and trade in `v34 - fatal error mod setup` after a restart. Check
+both layouts and verify the looted PDA sections use their model's artwork.
+
+## 0.1.2 original artwork
+
 Standalone patch for Ncenka's Fatal Error 1.7.9.6, with either the 1x1 or
 2x1 installer icon option. GRIP's later DLTX config previously overrode the
 textures, crops, and scale of several Fatal Error PDAs. The patch includes the
