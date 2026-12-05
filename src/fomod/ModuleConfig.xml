@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.14</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.15</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -69,6 +69,17 @@
 Для варианта New PDA 3D Models в Fatal Error с GAMMA. Восстанавливает положение Advantech P37B при приближении. На изображении показано, как экран обрезается до исправления.</description>
               <image path="fomod\images\advantech-zoom-before.jpg" />
               <files><folder source="08 Advantech Zoom Fix\gamedata" destination="gamedata" /></files>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Compatibility" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="PDA My Tasks compatibility">
+              <description>Enable if you use PDA My Tasks with Fatal Error 1.7.9.6. Restores the Task List button in Area Map when the map is available.
+
+Включите, если используете PDA My Tasks вместе с Fatal Error 1.7.9.6. Возвращает кнопку списка заданий, когда карта доступна.</description>
+              <files><folder source="09 PDA My Tasks Compatibility\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
           </plugins>

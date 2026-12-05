@@ -17,6 +17,9 @@ Fatal Error PDA Names patch so the installer's checkbox controls the names.
 Check **Fix Advantech zoom** if the Advantech P37B screen is cut off when
 zooming in with Fatal Error's **New PDA 3D Models** in GAMMA.
 
+Check **PDA My Tasks compatibility** if you use PDA My Tasks. It restores the
+Task List button in Area Map with Fatal Error 1.7.9.6.
+
 Отдельный патч для Fatal Error 1.7.9.6 и HD Inventory Icons Framework.
 Использует рендеры ПДА Fatal Error. Для MilDEF используются оригинальные
 игровые текстуры.
@@ -34,6 +37,9 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 
 Включите **Fix Advantech zoom**, если при приближении экран Advantech P37B
 обрезается с вариантом **New PDA 3D Models** в Fatal Error с GAMMA.
+
+Включите **PDA My Tasks compatibility**, если используете PDA My Tasks.
+Опция возвращает кнопку списка заданий на карте с Fatal Error 1.7.9.6.
 
 Blue, green, and red chevrons are from Kos' GRIP. The other badges were drawn
 for this patch.

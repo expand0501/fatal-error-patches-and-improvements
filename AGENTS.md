@@ -1,5 +1,15 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.15 optional PDA My Tasks compatibility
+
+The unchecked FOMOD option supplies a patched copy of Ncenka's Fatal Error
+1.7.9.6 PDA dispatch script. The normal map delegates to the previous PDA
+handler. Keep the Fatal Error checks and alternate screens when rebasing.
+
+In `v34 - fatal error mod setup`, enable Fatal Error and PDA My Tasks2.
+Open Area Map with normal signal, open Task List, return to the map, and
+repeat after reloading. Check the no-signal screen in an affected area.
+
 ## 0.1.14 optional Advantech zoom fix
 
 The unchecked FOMOD option restores Fatal Error's GAMMA aim offsets for

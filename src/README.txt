@@ -1,4 +1,4 @@
-Fatal Error PDA Icon Fix 0.1.14 by Expand
+Fatal Error PDA Icon Fix 0.1.15 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
 The installer offers rendered Fatal Error artwork with or without tier badges.
@@ -17,6 +17,9 @@ Dell Axim X51v and Juniper Archer Field PC.
 
 Check Fix Advantech zoom if the Advantech P37B screen is cut off when
 zooming in with Fatal Error's New PDA 3D Models in GAMMA.
+
+Check PDA My Tasks compatibility if you use PDA My Tasks. It restores the
+Task List button in Area Map with Fatal Error 1.7.9.6.
 
 The blue, green, and red chevrons are from Kos' GRIP.
 
@@ -37,3 +40,6 @@ Fatal Error PDA Names, затем перезапустите игру.
 
 Включите Fix Advantech zoom, если при приближении экран Advantech P37B
 обрезается с вариантом New PDA 3D Models в Fatal Error с GAMMA.
+
+Включите PDA My Tasks compatibility, если используете PDA My Tasks.
+Опция возвращает кнопку списка заданий на карте с Fatal Error 1.7.9.6.
