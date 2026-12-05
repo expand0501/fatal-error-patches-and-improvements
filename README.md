@@ -1,5 +1,7 @@
 # Fatal Error PDA Icon Fix
 
+[Download the latest release / Скачать последнюю версию](https://github.com/expand0501/fatal-error-pda-icon-fix/releases/latest)
+
 A standalone MO2 patch for Fatal Error 1.7.9.6 and HD Inventory Icons
 Framework. Uses rendered Fatal Error sprites, including the MilDEF with
 its original body and label textures.
