@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.7</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.8</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -13,6 +13,7 @@
               <description>Shows a badge for each PDA model.
 
 Показывает значок тира для каждой модели ПДА.</description>
+              <image path="fomod\images\tiers-on.png" />
               <conditionFlags><flag name="PdaTierBadges">with</flag></conditionFlags>
               <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
@@ -20,6 +21,7 @@
               <description>Shows only the PDA artwork.
 
 Показывает только изображение ПДА.</description>
+              <image path="fomod\images\tiers-off.png" />
               <conditionFlags><flag name="PdaTierBadges">without</flag></conditionFlags>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
@@ -31,6 +33,7 @@
               <description>Compact icons that occupy one inventory cell.
 
 Компактные иконки на одну ячейку инвентаря.</description>
+              <image path="fomod\images\size-1x1.png" />
               <conditionFlags><flag name="PdaIconSize">1x1</flag></conditionFlags>
               <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
@@ -38,6 +41,7 @@
               <description>Horizontal icons that occupy two inventory cells.
 
 Горизонтальные иконки на две ячейки инвентаря.</description>
+              <image path="fomod\images\size-2x1.png" />
               <conditionFlags><flag name="PdaIconSize">2x1</flag></conditionFlags>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
@@ -49,6 +53,7 @@
               <description>Renames Version 0.1, v2.0 and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC.
 
 Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
+              <image path="fomod\images\model-names.png" />
               <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>

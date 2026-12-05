@@ -1,5 +1,10 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.8 installer previews
+
+Each FOMOD option shows a PNG preview. Icon previews use crops from the DDS
+payloads. The name preview shows the three previous and replacement titles.
+
 ## 0.1.7 optional model names
 
 Use model names is an unchecked FOMOD option for any icon combination.
