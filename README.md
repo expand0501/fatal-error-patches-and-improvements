@@ -14,6 +14,9 @@ Check **Use model names** to rename Version 0.1, v2.0 and v3.1 to HP iPAQ
 h1930, Dell Axim X51v and Juniper Archer Field PC. Disable the standalone
 Fatal Error PDA Names patch so the installer's checkbox controls the names.
 
+Check **Fix Advantech zoom** if the Advantech P37B screen is cut off when
+zooming in with Fatal Error's **New PDA 3D Models** in GAMMA.
+
 Отдельный патч для Fatal Error 1.7.9.6 и HD Inventory Icons Framework.
 Использует рендеры ПДА Fatal Error. Для MilDEF используются оригинальные
 игровые текстуры.
@@ -28,6 +31,9 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 Включите **Use model names**, чтобы заменить названия версий 0.1, 2.0 и 3.1
 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC. Отключите
 отдельный патч Fatal Error PDA Names, чтобы выбор зависел от этой галочки.
+
+Включите **Fix Advantech zoom**, если при приближении экран Advantech P37B
+обрезается с вариантом **New PDA 3D Models** в Fatal Error с GAMMA.
 
 Blue, green, and red chevrons are from Kos' GRIP. The other badges were drawn
 for this patch.

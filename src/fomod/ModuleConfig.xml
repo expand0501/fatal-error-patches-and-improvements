@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error PDA Icon Fix 0.1.13</moduleName>
+  <moduleName>Fatal Error PDA Icon Fix 0.1.14</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
   </requiredInstallFiles>
@@ -57,6 +57,18 @@
 Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
               <image path="fomod\images\model-names.png" />
               <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="3D PDA" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Fix Advantech zoom">
+              <description>For Fatal Error's New PDA 3D Models in GAMMA. Restores the Advantech P37B's GAMMA zoom position. The image shows the clipping before the fix.
+
+Для варианта New PDA 3D Models в Fatal Error с GAMMA. Восстанавливает положение Advantech P37B при приближении. На изображении показано, как экран обрезается до исправления.</description>
+              <image path="fomod\images\advantech-zoom-before.jpg" />
+              <files><folder source="08 Advantech Zoom Fix\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
           </plugins>

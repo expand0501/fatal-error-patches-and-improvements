@@ -1,5 +1,12 @@
 # Fatal Error PDA Icon Fix
 
+## 0.1.14 optional Advantech zoom fix
+
+The unchecked FOMOD option restores Fatal Error's GAMMA aim offsets for
+`device_pda_milspec_hud` (Advantech P37B) after the New PDA 3D Models config.
+In `v34 - fatal error mod setup`, equip the Advantech and zoom in to check
+that the bottom of the screen is visible.
+
 ## 0.1.13 shared layout configs
 
 FOMOD size choices install shared DLTX files and explain the matching

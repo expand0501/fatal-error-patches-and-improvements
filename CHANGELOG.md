@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.1.14 (2026-12-05) Adds an optional FOMOD fix for the Advantech P37B's 3D zoom position in GAMMA.
 - 0.1.13 (2026-12-05) Shows the matching Fatal Error layout requirement in the installer and shares each layout config across both badge choices.
 - 0.1.12 (2026-12-05) Restores the original looted and quest PDA icons in both layouts while keeping the custom icons on the eight playable models.
 - 0.1.10 (2026-12-05) Thins the black outline on the GETAC and Advantech stars in both icon sizes and the installer preview.
