@@ -1,4 +1,4 @@
-PDA Mods Compatibility Patches 1.0.5 by Expand
+PDA Mods Compatibility Patches 1.0.6 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka (HD Inventory Icons Framework is optional via the Non-HD option).
 The installer offers rendered Fatal Error artwork with or without tier badges.
@@ -25,8 +25,10 @@ zooming in with Fatal Error's New PDA 3D Models in GAMMA.
 Check PDA My Tasks compatibility if you use PDA My Tasks. It restores the
 Task List button in Area Map with Fatal Error 1.7.9.6.
 With PDA My Tasks2, use Back to Launcher to return to the app list.
-Remote task turn-in, the RF receiver app, and Artefact Almanac require an HP
-iPAQ h1945 Pocket PC or higher-tier PDA. Check Grey Almanac Icon on the second installer page
+Whatever options you pick, remote task turn-in, the RF receiver app, and Artefact
+Almanac require an HP iPAQ h1945 Pocket PC or higher-tier PDA. With a lower-tier PDA
+the PDA radio receiver stops receiving until you equip a high enough PDA again.
+Check Grey Almanac Icon on the second installer page
 to match the Almanac tile to the Fatal Error launcher.
 
 The blue, green, and red chevrons are from Kos' GRIP.
@@ -56,6 +58,8 @@ Fatal Error PDA Names, затем перезапустите игру.
 Включите PDA My Tasks compatibility, если используете PDA My Tasks.
 Опция возвращает кнопку списка заданий на карте с Fatal Error 1.7.9.6.
 С PDA My Tasks2 кнопка «Назад в меню» возвращает в меню приложений.
-Для дистанционной сдачи заданий, радиоприёмника в КПК и Artefact Almanac
-нужен HP iPAQ h1945 Pocket PC или КПК более высокого тира. Опция Grey Almanac Icon на второй странице
+При любом выборе опций для дистанционной сдачи заданий, радиоприёмника в КПК и
+Artefact Almanac нужен HP iPAQ h1945 Pocket PC или КПК более высокого тира. С КПК
+младше радиоприёмник КПК не принимает сигналы, пока вы снова не наденете подходящий КПК.
+Опция Grey Almanac Icon на второй странице
 установщика подбирает для иконки альманаха серый цвет меню Fatal Error.

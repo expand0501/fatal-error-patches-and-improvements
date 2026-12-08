@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>PDA Mods Compatibility Patches 1.0.5</moduleName>
+  <moduleName>PDA Mods Compatibility Patches 1.0.6</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
     <folder source="00 PDA App Access\gamedata" destination="gamedata" />
@@ -89,6 +89,17 @@
     </installStep>
     <installStep name="Optional fixes">
       <optionalFileGroups order="Explicit">
+        <group name="PDA tier limits" type="SelectAll">
+          <plugins order="Explicit">
+            <plugin name="Tier limits (always on)">
+              <description>Always installed, whatever options you pick. Artefact Almanac, the PDA My Tasks RF receiver and remote task turn-in need an HP iPAQ h1945 Pocket PC or higher-tier PDA. With a lower-tier PDA the PDA radio receiver stops receiving until you equip a high enough PDA again.
+
+Устанавливается всегда, при любом выборе опций. Для Artefact Almanac, радиоприёмника КПК из PDA My Tasks и дистанционной сдачи заданий нужен HP iPAQ h1945 Pocket PC или КПК более высокого тира. С КПК младше радиоприёмник КПК не принимает сигналы, пока вы снова не наденете подходящий КПК.</description>
+              <conditionFlags><flag name="PdaTierLimits">on</flag></conditionFlags>
+              <typeDescriptor><type name="Required" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
         <group name="Fix Advantech Zoom" type="SelectAny">
           <plugins order="Explicit">
             <plugin name="Fix Advantech Zoom">
@@ -104,9 +115,9 @@
         <group name="PDA My Tasks Compatibility" type="SelectAny">
           <plugins order="Explicit">
             <plugin name="PDA My Tasks Compatibility">
-              <description>Enable if you use "PDA My Tasks" with Fatal Error 1.7.9.6. Restores Task List in Area Map and adds Back to Launcher to the RF receiver app in newer versions of "PDA My Tasks". The RF receiver app and remote task turn-in require an HP iPAQ h1945 Pocket PC or higher-tier PDA.
+              <description>Enable if you use "PDA My Tasks" with Fatal Error 1.7.9.6. Restores Task List in Area Map and adds Back to Launcher to the RF receiver app in newer versions of "PDA My Tasks".
 
-Включите эту опцию, если используете мод «PDA My Tasks» вместе с Fatal Error 1.7.9.6. Она возвращает кнопку «Список заданий» на экране карты и добавляет кнопку «Назад в меню» в приложение радиоприёмника в новых версиях «PDA My Tasks». Для приложения радиоприёмника и дистанционной сдачи заданий нужен HP iPAQ h1945 Pocket PC или КПК более высокого тира.</description>
+Включите эту опцию, если используете мод «PDA My Tasks» вместе с Fatal Error 1.7.9.6. Она возвращает кнопку «Список заданий» на экране карты и добавляет кнопку «Назад в меню» в приложение радиоприёмника в новых версиях «PDA My Tasks».</description>
               <files><folder source="09 PDA My Tasks Compatibility\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
@@ -115,9 +126,9 @@
         <group name="Almanac Icon" type="SelectAny">
           <plugins order="Explicit">
             <plugin name="Grey Almanac Icon">
-              <description>Matches the Artefact Almanac icon to the grey Fatal Error launcher icons. Almanac and the RF receiver app are available on the HP iPAQ h1945 Pocket PC and higher-tier PDAs.
+              <description>Matches the Artefact Almanac icon to the grey Fatal Error launcher icons.
 
-Подбирает для иконки Artefact Almanac серый цвет иконок меню Fatal Error. Альманах и приложение радиоприёмника доступны на HP iPAQ h1945 Pocket PC и на КПК более высоких тиров.</description>
+Подбирает для иконки Artefact Almanac серый цвет иконок меню Fatal Error.</description>
               <files><folder source="10 Grey Almanac Icon\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>

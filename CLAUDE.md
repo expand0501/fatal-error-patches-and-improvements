@@ -1,5 +1,19 @@
 # PDA Mods Compatibility Patches
 
+## 1.0.6 PDA receiver tier limit
+
+The tier limits (Almanac, RF app, PDA receiver, remote turn-in) are always installed
+from `00 PDA App Access`, whatever the installer choices; minimum tier 2 is fixed (script
+constant, no MCM). Expand approved this on 2026-12-08, with the per-frame tier check:
+`ui_pda_rf_tuner.pda_receiving` is wrapped, and the check runs only while the receiver is
+on and the PDA is charged. The saved on state and frequency are not changed.
+
+In-game check (PDA My Tasks2 enabled): on the h1945, tune the PDA receiver to a known
+signal; equip the h1930 or GETAC and check that the signal and indicator stop; equip
+the h1945 again and check that they return. Repeat after save/load with the low tier PDA
+equipped. The handheld RF receiver must work on any PDA tier. In the MO2 installer,
+page 2 shows "Tier limits (always on)" ticked and locked.
+
 ## 1.0.4 Non-HD icon resolution option
 
 Adds Icon resolution (HD Icons Framework (100 px) default vs Standard / Non-HD (50 px))

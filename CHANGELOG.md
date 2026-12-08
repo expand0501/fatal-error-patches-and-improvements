@@ -1,5 +1,6 @@
 # Changelog
 
+- 1.0.6 (2026-12-08) The PDA radio receiver from PDA My Tasks stops receiving while a PDA below the HP iPAQ h1945 Pocket PC is equipped. The installer and readmes now state that the PDA tier limits always apply.
 - 1.0.5 (2026-12-08) Renames the mod to PDA Mods Compatibility Patches (formerly Fatal Error Patches and Improvements). No gameplay changes.
 - 1.0.4 (2026-12-07) Adds a Standard / Non-HD (50 px, inv_grid_scale = 1) icon resolution option in the FOMOD installer for setups without HD Inventory Icons Framework.
 - 1.0.3 (2026-12-07) Adds an optional FOMOD setting (enabled by default) to update Milspec PDA's MCM submenu and visibility toggle names to Fatal Error's model names.
