@@ -1,5 +1,29 @@
 # Fatal Error Patches and Improvements
 
+## 1.0.4 Non-HD icon resolution option
+
+Adds Icon resolution (HD Icons Framework (100 px) default vs Standard / Non-HD (50 px))
+to Step 1 of the FOMOD installer. Non-HD pairs downscaled 512x64 (1x1) and 1024x64 (2x1)
+DDS atlases (12..15) with inv_grid_scale = 1 configs (16, 17) so the eight playable
+PDAs use 50x50 / 100x50 crops (device_pda_new at x=7 in 1x1 and x=14 in 2x1;
+itm_pda_uncommon at x=8 in 1x1 and x=16 in 2x1).
+
+In-game check: install the Non-HD option without HD Inventory Icons Framework enabled (both
+1x1 and 2x1, with/without tiers) and verify all eight playable PDAs and itm_pda_uncommon
+render full unclipped icons in inventory, trade, and spawner.
+
+## 1.0.3 Milspec PDA MCM names
+
+Adds an optional FOMOD checkbox (Recommended, under PDA names in Step 1) that
+ships zzz_st_expand_fe_milpda_names.xml in eng and us to rename all
+eight Milspec PDA MCM submenus (ui_mcm_menu_cfg_device_pda_*) and their
+visibility toggle labels (ui_mcm_milpda_cfg_device_pda_*_enabled) to Fatal
+Error's model names without the PDA /КПК  prefix. The zzz_ filename loads
+after both catsy_milpda.xml and Fatal Error's st_fe_mcm.xml.
+
+In-game check: open MCM -> Milspec PDA in English and Russian and verify all
+eight PDA submenus and top checkboxes show the model names (with no missing
+strings or version-number leftovers).
 ## 1.0.1 remote task turn-in
 
 In `v34 - fatal error mod setup`, complete an eligible non-story task with
