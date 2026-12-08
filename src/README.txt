@@ -1,4 +1,4 @@
-Fatal Error Patches and Improvements 1.0.4 by Expand
+PDA Mods Compatibility Patches 1.0.5 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka (HD Inventory Icons Framework is optional via the Non-HD option).
 The installer offers rendered Fatal Error artwork with or without tier badges.
@@ -11,6 +11,7 @@ If Fatal Error uses Vanilla icons, reinstall it with 1x1 or 2x1 first.
 Place this patch below Fatal Error and Kos' GRIP in MO2's left pane.
 Disable older Fatal Error PDA icon patches and the standalone Fatal Error
 PDA Names patch, then restart the game.
+This mod was formerly Fatal Error Patches and Improvements: disable that one too.
 Existing saves are supported.
 
 Use model names is selected by default. It renames Version 0.1, v2.0 and
@@ -41,6 +42,7 @@ The blue, green, and red chevrons are from Kos' GRIP.
 Разместите патч ниже Fatal Error и Kos' GRIP в левой панели MO2.
 Отключите предыдущие патчи иконок ПДА Fatal Error и отдельный патч
 Fatal Error PDA Names, затем перезапустите игру.
+Раньше мод назывался Fatal Error Patches and Improvements: отключите и его.
 Можно использовать с текущим сохранением.
 
 Опция Use model names включена по умолчанию. Она заменяет названия версий

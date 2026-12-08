@@ -1,6 +1,6 @@
-# Fatal Error Patches and Improvements
+# PDA Mods Compatibility Patches
 
-[Download the latest release / Скачать последнюю версию](https://github.com/expand0501/fatal-error-pda-icon-fix/releases/latest)
+[Download the latest release / Скачать последнюю версию](https://github.com/expand0501/pda-mods-compatibility-patches/releases/latest)
 
 A standalone MO2 patch for Fatal Error 1.7.9.6 (with or without HD Inventory Icons
 Framework). Uses rendered Fatal Error sprites, including the MilDEF with
@@ -11,6 +11,7 @@ or 2×1**, and **HD Icons Framework (100 px)** or **Standard / Non-HD (50 px)** 
 If Fatal Error uses **Vanilla**, reinstall it with **1×1** or **2×1** first.
 Place the patch below Fatal Error and Kos' GRIP in the left pane. Disable
 any older Fatal Error PDA icon patches and restart the game.
+This mod was formerly Fatal Error Patches and Improvements: disable that one too.
 
 **Use model names** is selected by default. It renames Version 0.1, v2.0
 and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC. Disable the standalone
@@ -38,6 +39,7 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 с вариантом **1×1** или **2×1**. Разместите патч ниже Fatal Error и Kos' GRIP
 в левой панели.
 Отключите предыдущие патчи иконок ПДА Fatal Error и перезапустите игру.
+Раньше мод назывался Fatal Error Patches and Improvements: отключите и его.
 
 Опция **Use model names** включена по умолчанию. Она заменяет названия
 версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC. Отключите

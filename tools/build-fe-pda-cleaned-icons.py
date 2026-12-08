@@ -33,7 +33,7 @@ def generate():
                               'inv_grid_scale = 2', f'inv_grid_width = {2*layout}',
                               'inv_grid_height = 2', f'inv_grid_x = {2*layout*i}', 'inv_grid_y = 0'))
         config = ('\r\n'.join(lines) + '\r\n').encode('ascii')
-        for variant, project in enumerate(('fatal-error-pda-icon-fix', 'fatal-error-pda-tier-icons')):
+        for variant, project in enumerate(('pda-mods-compatibility-patches', 'fatal-error-pda-tier-icons')):
             atlas = Image.new('RGBA', (atlas_width, 128))
             for i, sprite in enumerate(sprites):
                 cell = sprite.copy()

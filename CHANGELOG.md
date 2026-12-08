@@ -1,5 +1,6 @@
 # Changelog
 
+- 1.0.5 (2026-12-08) Renames the mod to PDA Mods Compatibility Patches (formerly Fatal Error Patches and Improvements). No gameplay changes.
 - 1.0.4 (2026-12-07) Adds a Standard / Non-HD (50 px, inv_grid_scale = 1) icon resolution option in the FOMOD installer for setups without HD Inventory Icons Framework.
 - 1.0.3 (2026-12-07) Adds an optional FOMOD setting (enabled by default) to update Milspec PDA's MCM submenu and visibility toggle names to Fatal Error's model names.
 - 1.0.2 (2026-12-06) Renames the mod to Fatal Error Patches and Improvements.

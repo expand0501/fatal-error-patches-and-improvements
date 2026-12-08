@@ -1,4 +1,4 @@
-# Fatal Error Patches and Improvements
+# PDA Mods Compatibility Patches
 
 ## 1.0.4 Non-HD icon resolution option
 
