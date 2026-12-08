@@ -1,12 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>PDA Mods Compatibility Patches 1.0.6</moduleName>
+  <moduleName>Fatal Error Patches and Improvements 1.0.7</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
     <folder source="00 PDA App Access\gamedata" destination="gamedata" />
   </requiredInstallFiles>
   <installSteps order="Explicit">
     <installStep name="PDA options">
+      <optionalFileGroups order="Explicit">
+        <group name="PDA icons" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Use this mod's PDA icons">
+              <description>Replaces the PDA item icons with this mod's renders. The next page sets badges, size and resolution.
+
+Заменяет иконки предметов КПК рендерами этого мода. На следующей странице выбираются значки, размер и разрешение.</description>
+              <image path="fomod\images\tiers-on.png" />
+              <conditionFlags><flag name="PdaIcons">mod</flag></conditionFlags>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="Keep my current icons">
+              <description>Does not change PDA item icons. They stay as Fatal Error or your other icon mods set them.
+
+Не меняет иконки предметов КПК. Они остаются такими, как их задают Fatal Error или другие ваши моды на иконки.</description>
+              <conditionFlags><flag name="PdaIcons">keep</flag></conditionFlags>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="PDA names" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Use model names">
+              <description>Renames Version 0.1, v2.0 and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC.
+
+Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
+              <image path="fomod\images\model-names.png" />
+              <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="Milspec PDA MCM names">
+              <description>Updates Milspec PDA's MCM settings to use the Fatal Error model names (HP iPAQ h1930, HP iPAQ h1945 Pocket PC, Dell Axim X51v, Juniper Archer Field PC, MilDEF DB6M, Advantech P37B, GETAC PS535E, MT-55 Kulon).
+
+Обновляет названия КПК в настройках Milspec PDA (MCM) на названия моделей из Fatal Error (HP iPAQ h1930, HP iPAQ h1945 Pocket PC, Dell Axim X51v, Juniper Archer Field PC, MilDEF DB6M, Advantech P37B, GETAC PS535E, MT-55 Кулон).</description>
+              <files><folder source="11 Milspec PDA Model Names\gamedata" destination="gamedata" /></files>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="Icon style">
+      <visible>
+        <flagDependency flag="PdaIcons" value="mod" />
+      </visible>
       <optionalFileGroups order="Explicit">
         <group name="Tier badges" type="SelectExactlyOne">
           <plugins order="Explicit">
@@ -31,17 +76,17 @@
         <group name="Icon size (match Fatal Error)" type="SelectExactlyOne">
           <plugins order="Explicit">
             <plugin name="1x1">
-              <description>Requires FE - PDA Icons set to 1x1 in Fatal Error. If you selected Vanilla, reinstall Fatal Error with 1x1 first.
+              <description>Requires FE - PDA Icons set to 1x1 in Fatal Error. If you selected Vanilla, reinstall Fatal Error with 1x1 first, or go back and keep your current icons.
 
-В установщике Fatal Error выберите 1x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1.</description>
+В установщике Fatal Error выберите 1x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1 или вернитесь и оставьте текущие иконки.</description>
               <image path="fomod\images\size-1x1.png" />
               <conditionFlags><flag name="PdaIconSize">1x1</flag></conditionFlags>
               <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
             <plugin name="2x1">
-              <description>Requires FE - PDA Icons set to 2x1 in Fatal Error. If you selected Vanilla, reinstall Fatal Error with 2x1 first.
+              <description>Requires FE - PDA Icons set to 2x1 in Fatal Error. If you selected Vanilla, reinstall Fatal Error with 2x1 first, or go back and keep your current icons.
 
-В установщике Fatal Error выберите 2x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 2x1.</description>
+В установщике Fatal Error выберите 2x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 2x1 или вернитесь и оставьте текущие иконки.</description>
               <image path="fomod\images\size-2x1.png" />
               <conditionFlags><flag name="PdaIconSize">2x1</flag></conditionFlags>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
@@ -63,25 +108,6 @@
 Для сборок без HD Inventory Icons Framework (иконки 50 px, inv_grid_scale = 1). Не используйте вместе с HD Inventory Icons Framework.</description>
               <conditionFlags><flag name="PdaIconHd">nonhd</flag></conditionFlags>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
-            </plugin>
-          </plugins>
-        </group>
-        <group name="PDA names" type="SelectAny">
-          <plugins order="Explicit">
-            <plugin name="Use model names">
-              <description>Renames Version 0.1, v2.0 and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC.
-
-Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
-              <image path="fomod\images\model-names.png" />
-              <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
-              <typeDescriptor><type name="Recommended" /></typeDescriptor>
-            </plugin>
-            <plugin name="Milspec PDA MCM names">
-              <description>Updates Milspec PDA's MCM settings to use the Fatal Error model names (HP iPAQ h1930, HP iPAQ h1945 Pocket PC, Dell Axim X51v, Juniper Archer Field PC, MilDEF DB6M, Advantech P37B, GETAC PS535E, MT-55 Kulon).
-
-Обновляет названия КПК в настройках Milspec PDA (MCM) на названия моделей из Fatal Error (HP iPAQ h1930, HP iPAQ h1945 Pocket PC, Dell Axim X51v, Juniper Archer Field PC, MilDEF DB6M, Advantech P37B, GETAC PS535E, MT-55 Кулон).</description>
-              <files><folder source="11 Milspec PDA Model Names\gamedata" destination="gamedata" /></files>
-              <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
           </plugins>
         </group>
@@ -141,6 +167,7 @@
     <patterns>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="without" />
           <flagDependency flag="PdaIconSize" value="1x1" />
           <flagDependency flag="PdaIconHd" value="hd" />
@@ -152,6 +179,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="without" />
           <flagDependency flag="PdaIconSize" value="2x1" />
           <flagDependency flag="PdaIconHd" value="hd" />
@@ -163,6 +191,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="with" />
           <flagDependency flag="PdaIconSize" value="1x1" />
           <flagDependency flag="PdaIconHd" value="hd" />
@@ -174,6 +203,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="with" />
           <flagDependency flag="PdaIconSize" value="2x1" />
           <flagDependency flag="PdaIconHd" value="hd" />
@@ -185,6 +215,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="without" />
           <flagDependency flag="PdaIconSize" value="1x1" />
           <flagDependency flag="PdaIconHd" value="nonhd" />
@@ -196,6 +227,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="without" />
           <flagDependency flag="PdaIconSize" value="2x1" />
           <flagDependency flag="PdaIconHd" value="nonhd" />
@@ -207,6 +239,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="with" />
           <flagDependency flag="PdaIconSize" value="1x1" />
           <flagDependency flag="PdaIconHd" value="nonhd" />
@@ -218,6 +251,7 @@
       </pattern>
       <pattern>
         <dependencies operator="And">
+          <flagDependency flag="PdaIcons" value="mod" />
           <flagDependency flag="PdaTierBadges" value="with" />
           <flagDependency flag="PdaIconSize" value="2x1" />
           <flagDependency flag="PdaIconHd" value="nonhd" />

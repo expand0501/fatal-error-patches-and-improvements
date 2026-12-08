@@ -1,17 +1,20 @@
-PDA Mods Compatibility Patches 1.0.6 by Expand
+Fatal Error Patches and Improvements 1.0.7 by Expand
 
 Requires Fatal Error 1.7.9.6 by Ncenka (HD Inventory Icons Framework is optional via the Non-HD option).
-The installer offers rendered Fatal Error artwork with or without tier badges.
+The installer can keep your current PDA icons or use rendered Fatal Error
+artwork with or without tier badges.
 The MilDEF render uses its original game body and label textures.
 
-Install this ZIP in MO2 and choose whether to show tier badges, whether
-to use 1x1 or 2x1 icons, and HD Icons Framework (100 px) or Standard / Non-HD (50 px).
-Match the FE - PDA Icons size in Fatal Error.
-If Fatal Error uses Vanilla icons, reinstall it with 1x1 or 2x1 first.
+Install this ZIP in MO2. On the first page, pick Use this mod's PDA icons or
+Keep my current icons. With this mod's icons, the next page asks whether to show
+tier badges, whether to use 1x1 or 2x1 icons, and HD Icons Framework (100 px) or
+Standard / Non-HD (50 px). Match the FE - PDA Icons size in Fatal Error.
+If Fatal Error uses Vanilla icons, keep your current icons, or reinstall it with
+1x1 or 2x1 first.
 Place this patch below Fatal Error and Kos' GRIP in MO2's left pane.
-Disable older Fatal Error PDA icon patches and the standalone Fatal Error
-PDA Names patch, then restart the game.
-This mod was formerly Fatal Error Patches and Improvements: disable that one too.
+Disable the standalone Fatal Error PDA Names patch. If you use this mod's icons,
+also disable older Fatal Error PDA icon patches. Then restart the game.
+This mod was briefly named PDA Mods Compatibility Patches: disable that one too.
 Existing saves are supported.
 
 Use model names is selected by default. It renames Version 0.1, v2.0 and
@@ -34,17 +37,20 @@ to match the Almanac tile to the Fatal Error launcher.
 The blue, green, and red chevrons are from Kos' GRIP.
 
 Требуется Fatal Error 1.7.9.6 от Ncenka (HD Inventory Icons Framework не обязателен при выборе варианта Non-HD).
-В установщике можно выбрать рендеры ПДА Fatal Error со значками тиров или без них.
+Установщик может оставить текущие иконки КПК или поставить рендеры ПДА Fatal Error
+со значками тиров или без них.
 Для рендера MilDEF используются оригинальные игровые текстуры.
 
-Установите ZIP через MO2 и выберите, отображать ли значки тиров, размер
-иконок 1x1 или 2x1, а также HD Icons Framework (100 px) или Standard / Non-HD (50 px).
-Выберите размер из раздела FE - PDA Icons в Fatal Error.
-Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1 или 2x1.
+Установите ZIP через MO2. На первой странице выберите Use this mod's PDA icons
+или Keep my current icons. С иконками этого мода на следующей странице выберите,
+отображать ли значки тиров, размер иконок 1x1 или 2x1, а также HD Icons Framework
+(100 px) или Standard / Non-HD (50 px). Размер должен совпадать с разделом
+FE - PDA Icons в Fatal Error. Если выбран вариант Vanilla, оставьте текущие иконки
+или сначала переустановите Fatal Error с вариантом 1x1 или 2x1.
 Разместите патч ниже Fatal Error и Kos' GRIP в левой панели MO2.
-Отключите предыдущие патчи иконок ПДА Fatal Error и отдельный патч
-Fatal Error PDA Names, затем перезапустите игру.
-Раньше мод назывался Fatal Error Patches and Improvements: отключите и его.
+Отключите отдельный патч Fatal Error PDA Names. Если используете иконки этого
+мода, отключите и предыдущие патчи иконок ПДА Fatal Error. Затем перезапустите игру.
+Мод некоторое время назывался PDA Mods Compatibility Patches: отключите и его.
 Можно использовать с текущим сохранением.
 
 Опция Use model names включена по умолчанию. Она заменяет названия версий

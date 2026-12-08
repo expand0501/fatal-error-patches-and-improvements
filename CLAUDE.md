@@ -1,4 +1,17 @@
-# PDA Mods Compatibility Patches
+# Fatal Error Patches and Improvements
+
+Named PDA Mods Compatibility Patches in 1.0.5 and 1.0.6; renamed back in 1.0.7.
+
+## 1.0.7 optional icons
+
+Installer page 1 chooses "Use this mod's PDA icons" (preselected, Expand's choice
+2026-12-08) or "Keep my current icons". Keep installs none of folders 01-04, 06-07
+and 12-17. Page "Icon style" (badges, size, resolution) shows only for this mod's
+icons; every conditional pattern also requires the `PdaIcons` flag `mod`.
+
+In-game check: in the MO2 installer, pick Keep and check that "Icon style" is
+skipped and no `expand_fe_pda_hd.dds` or icon ltx is installed; go Back, pick this
+mod's icons and check that the page returns and the icons install.
 
 ## 1.0.6 PDA receiver tier limit
 

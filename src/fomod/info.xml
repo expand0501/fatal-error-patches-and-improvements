@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <fomod>
-  <Name>PDA Mods Compatibility Patches</Name>
+  <Name>Fatal Error Patches and Improvements</Name>
   <Author>Expand</Author>
-  <Version>1.0.6</Version>
-  <Description>Choose the icon size and tier badges. Optional fixes include PDA model names, Advantech zoom, and PDA My Tasks compatibility.
+  <Version>1.0.7</Version>
+  <Description>Keep your current PDA icons or use this mod's, with a choice of size and tier badges. Optional fixes include PDA model names, Advantech zoom, and PDA My Tasks compatibility.
 
-Выберите размер иконок и отображение значков тиров. Дополнительные опции включают названия моделей ПДА, исправление приближения Advantech и совместимость с PDA My Tasks.</Description>
+Оставьте текущие иконки КПК или выберите иконки мода с нужным размером и значками тиров. Дополнительные опции включают названия моделей ПДА, исправление приближения Advantech и совместимость с PDA My Tasks.</Description>
 </fomod>

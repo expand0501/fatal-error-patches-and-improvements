@@ -1,7 +1,7 @@
 {
-  "name": "PDA Mods Compatibility Patches",
-  "version": "1.0.6",
-  "zip": "PDA_Mods_Compatibility_Patches_by_Expand_{version}",
-  "zipLegacy": ["Fatal_Error_Patches_and_Improvements_by_Expand_{version}", "Fatal_Error_PDA_Icon_Fix_by_Expand_{version}"],
+  "name": "Fatal Error Patches and Improvements",
+  "version": "1.0.7",
+  "zip": "Fatal_Error_Patches_and_Improvements_by_Expand_{version}",
+  "zipLegacy": ["PDA_Mods_Compatibility_Patches_by_Expand_{version}", "Fatal_Error_PDA_Icon_Fix_by_Expand_{version}"],
   "versionFiles": ["src/README.txt", "src/fomod/info.xml", "src/fomod/ModuleConfig.xml"]
 }

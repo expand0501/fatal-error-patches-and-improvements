@@ -4,7 +4,7 @@ from preview_fe_pda_assets import preview
 
 SCALE = 4
 WORKSPACE = Path(__file__).resolve().parent.parent
-OUT = WORKSPACE / "mods/pda-mods-compatibility-patches/src/fomod/images"
+OUT = WORKSPACE / "mods/fatal-error-patches-and-improvements/src/fomod/images"
 RENDERS = WORKSPACE / "reports/fe-pda-renders"
 LABELS = ("h1930", "h1945", "X51v", "Archer", "MilDEF", "GETAC", "Advantech", "Kulon")
 INK = "#e8eee8"
