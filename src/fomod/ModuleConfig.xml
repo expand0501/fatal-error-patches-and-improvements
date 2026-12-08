@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Fatal Error Patches and Improvements 1.0.2</moduleName>
+  <moduleName>Fatal Error Patches and Improvements 1.0.4</moduleName>
   <requiredInstallFiles>
     <file source="README.txt" destination="README.txt" />
     <folder source="00 PDA App Access\gamedata" destination="gamedata" />
@@ -35,7 +35,6 @@
 
 В установщике Fatal Error выберите 1x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1.</description>
               <image path="fomod\images\size-1x1.png" />
-              <files><folder source="06 1x1 Config\gamedata" destination="gamedata" /></files>
               <conditionFlags><flag name="PdaIconSize">1x1</flag></conditionFlags>
               <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
@@ -44,8 +43,25 @@
 
 В установщике Fatal Error выберите 2x1 в разделе FE - PDA Icons. Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 2x1.</description>
               <image path="fomod\images\size-2x1.png" />
-              <files><folder source="07 2x1 Config\gamedata" destination="gamedata" /></files>
               <conditionFlags><flag name="PdaIconSize">2x1</flag></conditionFlags>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Icon resolution" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="HD Icons Framework (100 px)">
+              <description>For setups with HD Inventory Icons Framework (100 px icons). Recommended for GAMMA.
+
+Для сборок с HD Inventory Icons Framework (иконки 100 px). Рекомендуется для GAMMA.</description>
+              <conditionFlags><flag name="PdaIconHd">hd</flag></conditionFlags>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="Standard / Non-HD (50 px)">
+              <description>For setups without HD Inventory Icons Framework (50 px icons, inv_grid_scale = 1). Do not use with HD Inventory Icons Framework.
+
+Для сборок без HD Inventory Icons Framework (иконки 50 px, inv_grid_scale = 1). Не используйте вместе с HD Inventory Icons Framework.</description>
+              <conditionFlags><flag name="PdaIconHd">nonhd</flag></conditionFlags>
               <typeDescriptor><type name="Optional" /></typeDescriptor>
             </plugin>
           </plugins>
@@ -58,6 +74,13 @@
 Заменяет названия версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.</description>
               <image path="fomod\images\model-names.png" />
               <files><folder source="05 PDA Model Names\gamedata" destination="gamedata" /></files>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="Milspec PDA MCM names">
+              <description>Updates Milspec PDA's MCM settings to use the Fatal Error model names (HP iPAQ h1930, HP iPAQ h1945 Pocket PC, Dell Axim X51v, Juniper Archer Field PC, MilDEF DB6M, Advantech P37B, GETAC PS535E, MT-55 Kulon).
+
+Обновляет названия КПК в настройках Milspec PDA (MCM) на названия моделей из Fatal Error (HP iPAQ h1930, HP iPAQ h1945 Pocket PC, Dell Axim X51v, Juniper Archer Field PC, MilDEF DB6M, Advantech P37B, GETAC PS535E, MT-55 Кулон).</description>
+              <files><folder source="11 Milspec PDA Model Names\gamedata" destination="gamedata" /></files>
               <typeDescriptor><type name="Recommended" /></typeDescriptor>
             </plugin>
           </plugins>
@@ -109,29 +132,89 @@
         <dependencies operator="And">
           <flagDependency flag="PdaTierBadges" value="without" />
           <flagDependency flag="PdaIconSize" value="1x1" />
+          <flagDependency flag="PdaIconHd" value="hd" />
         </dependencies>
-        <files><folder source="01 1x1 No Tier\gamedata" destination="gamedata" /></files>
+        <files>
+          <folder source="01 1x1 No Tier\gamedata" destination="gamedata" />
+          <folder source="06 1x1 Config\gamedata" destination="gamedata" />
+        </files>
       </pattern>
       <pattern>
         <dependencies operator="And">
           <flagDependency flag="PdaTierBadges" value="without" />
           <flagDependency flag="PdaIconSize" value="2x1" />
+          <flagDependency flag="PdaIconHd" value="hd" />
         </dependencies>
-        <files><folder source="02 2x1 No Tier\gamedata" destination="gamedata" /></files>
+        <files>
+          <folder source="02 2x1 No Tier\gamedata" destination="gamedata" />
+          <folder source="07 2x1 Config\gamedata" destination="gamedata" />
+        </files>
       </pattern>
       <pattern>
         <dependencies operator="And">
           <flagDependency flag="PdaTierBadges" value="with" />
           <flagDependency flag="PdaIconSize" value="1x1" />
+          <flagDependency flag="PdaIconHd" value="hd" />
         </dependencies>
-        <files><folder source="03 1x1 With Tier\gamedata" destination="gamedata" /></files>
+        <files>
+          <folder source="03 1x1 With Tier\gamedata" destination="gamedata" />
+          <folder source="06 1x1 Config\gamedata" destination="gamedata" />
+        </files>
       </pattern>
       <pattern>
         <dependencies operator="And">
           <flagDependency flag="PdaTierBadges" value="with" />
           <flagDependency flag="PdaIconSize" value="2x1" />
+          <flagDependency flag="PdaIconHd" value="hd" />
         </dependencies>
-        <files><folder source="04 2x1 With Tier\gamedata" destination="gamedata" /></files>
+        <files>
+          <folder source="04 2x1 With Tier\gamedata" destination="gamedata" />
+          <folder source="07 2x1 Config\gamedata" destination="gamedata" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="without" />
+          <flagDependency flag="PdaIconSize" value="1x1" />
+          <flagDependency flag="PdaIconHd" value="nonhd" />
+        </dependencies>
+        <files>
+          <folder source="12 1x1 No Tier Non-HD\gamedata" destination="gamedata" />
+          <folder source="16 1x1 Config Non-HD\gamedata" destination="gamedata" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="without" />
+          <flagDependency flag="PdaIconSize" value="2x1" />
+          <flagDependency flag="PdaIconHd" value="nonhd" />
+        </dependencies>
+        <files>
+          <folder source="13 2x1 No Tier Non-HD\gamedata" destination="gamedata" />
+          <folder source="17 2x1 Config Non-HD\gamedata" destination="gamedata" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="with" />
+          <flagDependency flag="PdaIconSize" value="1x1" />
+          <flagDependency flag="PdaIconHd" value="nonhd" />
+        </dependencies>
+        <files>
+          <folder source="14 1x1 With Tier Non-HD\gamedata" destination="gamedata" />
+          <folder source="16 1x1 Config Non-HD\gamedata" destination="gamedata" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="PdaTierBadges" value="with" />
+          <flagDependency flag="PdaIconSize" value="2x1" />
+          <flagDependency flag="PdaIconHd" value="nonhd" />
+        </dependencies>
+        <files>
+          <folder source="15 2x1 With Tier Non-HD\gamedata" destination="gamedata" />
+          <folder source="17 2x1 Config Non-HD\gamedata" destination="gamedata" />
+        </files>
       </pattern>
     </patterns>
   </conditionalFileInstalls>

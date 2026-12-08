@@ -1,5 +1,7 @@
 # Changelog
 
+- 1.0.4 (2026-12-07) Adds a Standard / Non-HD (50 px, inv_grid_scale = 1) icon resolution option in the FOMOD installer for setups without HD Inventory Icons Framework.
+- 1.0.3 (2026-12-07) Adds an optional FOMOD setting (enabled by default) to update Milspec PDA's MCM submenu and visibility toggle names to Fatal Error's model names.
 - 1.0.2 (2026-12-06) Renames the mod to Fatal Error Patches and Improvements.
 - 1.0.1 (2026-12-06) Requires an HP iPAQ h1945 Pocket PC or higher-tier PDA to turn in tasks remotely through PDA My Tasks.
 - 1.0.0 (2026-12-06) First public release of the tested 0.1.20 build.

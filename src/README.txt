@@ -1,11 +1,12 @@
-Fatal Error Patches and Improvements 1.0.2 by Expand
+Fatal Error Patches and Improvements 1.0.4 by Expand
 
-Requires Fatal Error 1.7.9.6 by Ncenka and HD Inventory Icons Framework.
+Requires Fatal Error 1.7.9.6 by Ncenka (HD Inventory Icons Framework is optional via the Non-HD option).
 The installer offers rendered Fatal Error artwork with or without tier badges.
 The MilDEF render uses its original game body and label textures.
 
-Install this ZIP in MO2 and choose whether to show tier badges and whether
-to use 1x1 or 2x1 icons. Match the FE - PDA Icons size in Fatal Error.
+Install this ZIP in MO2 and choose whether to show tier badges, whether
+to use 1x1 or 2x1 icons, and HD Icons Framework (100 px) or Standard / Non-HD (50 px).
+Match the FE - PDA Icons size in Fatal Error.
 If Fatal Error uses Vanilla icons, reinstall it with 1x1 or 2x1 first.
 Place this patch below Fatal Error and Kos' GRIP in MO2's left pane.
 Disable older Fatal Error PDA icon patches and the standalone Fatal Error
@@ -14,6 +15,8 @@ Existing saves are supported.
 
 Use model names is selected by default. It renames Version 0.1, v2.0 and
 v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC.
+Milspec PDA MCM names is also selected by default and updates Milspec PDA's
+MCM settings to the Fatal Error model names.
 
 Check Fix Advantech zoom if the Advantech P37B screen is cut off when
 zooming in with Fatal Error's New PDA 3D Models in GAMMA.
@@ -27,12 +30,13 @@ to match the Almanac tile to the Fatal Error launcher.
 
 The blue, green, and red chevrons are from Kos' GRIP.
 
-Требуются Fatal Error 1.7.9.6 от Ncenka и HD Inventory Icons Framework.
+Требуется Fatal Error 1.7.9.6 от Ncenka (HD Inventory Icons Framework не обязателен при выборе варианта Non-HD).
 В установщике можно выбрать рендеры ПДА Fatal Error со значками тиров или без них.
 Для рендера MilDEF используются оригинальные игровые текстуры.
 
-Установите ZIP через MO2 и выберите, отображать ли значки тиров, а также
-размер иконок 1x1 или 2x1. Выберите размер из раздела FE - PDA Icons в Fatal Error.
+Установите ZIP через MO2 и выберите, отображать ли значки тиров, размер
+иконок 1x1 или 2x1, а также HD Icons Framework (100 px) или Standard / Non-HD (50 px).
+Выберите размер из раздела FE - PDA Icons в Fatal Error.
 Если выбран вариант Vanilla, сначала переустановите Fatal Error с вариантом 1x1 или 2x1.
 Разместите патч ниже Fatal Error и Kos' GRIP в левой панели MO2.
 Отключите предыдущие патчи иконок ПДА Fatal Error и отдельный патч
@@ -41,6 +45,8 @@ Fatal Error PDA Names, затем перезапустите игру.
 
 Опция Use model names включена по умолчанию. Она заменяет названия версий
 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC.
+Опция Milspec PDA MCM names также включена по умолчанию и обновляет
+названия КПК в настройках Milspec PDA (MCM) на названия моделей из Fatal Error.
 
 Включите Fix Advantech zoom, если при приближении экран Advantech P37B
 обрезается с вариантом New PDA 3D Models в Fatal Error с GAMMA.

@@ -1,6 +1,6 @@
 {
   "name": "Fatal Error Patches and Improvements",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "zip": "Fatal_Error_Patches_and_Improvements_by_Expand_{version}",
   "zipLegacy": ["Fatal_Error_PDA_Icon_Fix_by_Expand_{version}"],
   "versionFiles": ["src/README.txt", "src/fomod/info.xml", "src/fomod/ModuleConfig.xml"]

@@ -2,12 +2,12 @@
 
 [Download the latest release / Скачать последнюю версию](https://github.com/expand0501/fatal-error-pda-icon-fix/releases/latest)
 
-A standalone MO2 patch for Fatal Error 1.7.9.6 and HD Inventory Icons
-Framework. Uses rendered Fatal Error sprites, including the MilDEF with
+A standalone MO2 patch for Fatal Error 1.7.9.6 (with or without HD Inventory Icons
+Framework). Uses rendered Fatal Error sprites, including the MilDEF with
 its original body and label textures.
 
-Install the ZIP in MO2 and pick **with or without tier badges** and **1×1
-or 2×1** in the installer. Match the **FE - PDA Icons** size in Fatal Error.
+Install the ZIP in MO2 and pick **with or without tier badges**, **1×1
+or 2×1**, and **HD Icons Framework (100 px)** or **Standard / Non-HD (50 px)** in the installer. Match the **FE - PDA Icons** size in Fatal Error.
 If Fatal Error uses **Vanilla**, reinstall it with **1×1** or **2×1** first.
 Place the patch below Fatal Error and Kos' GRIP in the left pane. Disable
 any older Fatal Error PDA icon patches and restart the game.
@@ -15,6 +15,8 @@ any older Fatal Error PDA icon patches and restart the game.
 **Use model names** is selected by default. It renames Version 0.1, v2.0
 and v3.1 to HP iPAQ h1930, Dell Axim X51v and Juniper Archer Field PC. Disable the standalone
 Fatal Error PDA Names patch so the installer's checkbox controls the names.
+**Milspec PDA MCM names** is also selected by default and updates Milspec PDA's
+MCM settings to the Fatal Error model names.
 
 Check **Fix Advantech zoom** if the Advantech P37B screen is cut off when
 zooming in with Fatal Error's **New PDA 3D Models** in GAMMA.
@@ -26,12 +28,12 @@ Remote task turn-in, the RF receiver app, and Artefact Almanac require an HP
 iPAQ h1945 Pocket PC or higher-tier PDA. **Grey Almanac Icon** on the second installer page
 matches the Almanac tile to the Fatal Error launcher.
 
-Отдельный патч для Fatal Error 1.7.9.6 и HD Inventory Icons Framework.
+Отдельный патч для Fatal Error 1.7.9.6 (с HD Inventory Icons Framework или без него).
 Использует рендеры ПДА Fatal Error. Для MilDEF используются оригинальные
 игровые текстуры.
 
 Установите ZIP через MO2. В установщике выберите **со значками тиров или
-без них** и **1×1 или 2×1**. Выберите размер, который используется в Fatal
+без них**, **1×1 или 2×1** и **HD Icons Framework (100 px)** или **Standard / Non-HD (50 px)**. Выберите размер, который используется в Fatal
 Error. Если выбран вариант **Vanilla**, сначала переустановите Fatal Error
 с вариантом **1×1** или **2×1**. Разместите патч ниже Fatal Error и Kos' GRIP
 в левой панели.
@@ -40,6 +42,8 @@ Error. Если выбран вариант **Vanilla**, сначала пере
 Опция **Use model names** включена по умолчанию. Она заменяет названия
 версий 0.1, 2.0 и 3.1 на HP iPAQ h1930, Dell Axim X51v и Juniper Archer Field PC. Отключите
 отдельный патч Fatal Error PDA Names, чтобы выбор зависел от этой галочки.
+Опция **Milspec PDA MCM names** также включена по умолчанию и обновляет
+названия КПК в настройках Milspec PDA (MCM) на названия моделей из Fatal Error.
 
 Включите **Fix Advantech zoom**, если при приближении экран Advantech P37B
 обрезается с вариантом **New PDA 3D Models** в Fatal Error с GAMMA.
